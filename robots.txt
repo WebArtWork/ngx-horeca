@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://horeca.webart.work/sitemap.xml
